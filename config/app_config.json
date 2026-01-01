@@ -1,0 +1,19 @@
+{
+  "App": {
+    "Title": "GM YASHPAL"
+  },
+  "UI": {
+    "FontName": "Segoe UI",
+    "FontSize": 9
+  },
+  "DB": {
+    "HOST": "HOST-ADDRESS",
+    "PORT": "PORT",
+    "USER": "DB-USER",
+    "PASSWORD": "DB-PASSWORD",
+    "NAME": "DB-NAME"
+  },
+  "Defaults": {
+    "VARCHARS": [50, 100, 255, 500, 1000]
+  }
+}
